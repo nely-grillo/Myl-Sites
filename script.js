@@ -23,7 +23,7 @@ const CONFIG = {
 
   // Contatos
   whatsapp: "5511927341564", // DDI + DDD + número, só dígitos. Deixe "" para desligar o WhatsApp.
-  whatsappMensagem: "Olá! Vi o site da Myl Sites e quero saber mais sobre um site para o meu negócio.",
+  whatsappMensagem: "Olá! Quero saber sobre o site para o meu negócio.",
   email: "[E-MAIL]",         // ex.: "contato@mylsites.com.br"
   emailAssunto: "Quero um site para o meu negócio",
   instagram: "[@USUARIO]",   // ex.: "@mylsites"
