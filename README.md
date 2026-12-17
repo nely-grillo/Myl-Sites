@@ -30,10 +30,8 @@ Quase tudo se muda no topo do `script.js`, no objeto `CONFIG`:
 | `pagamento` | Forma de pagamento | 50% + 50%; Pix, boleto e cartão (link Mercado Pago) |
 | `dominioHospedagem`, `dominioHospedagemDetalhe` | Textos sobre domínio e hospedagem | ver arquivo |
 | `whatsapp`, `whatsappMensagem` | WhatsApp Business e mensagem pronta | 5511927341564 |
-| `email` | E-mail de contato | **a preencher** |
-| `instagram` | Instagram | **a preencher** |
 
-Campos que continuam entre colchetes (ex.: `[E-MAIL]`) são tratados como "não preenchidos" e o botão correspondente fica escondido. Deixar `whatsapp: ""` desliga todos os botões de WhatsApp.
+O contato é só pelo WhatsApp (decisão: sem e-mail nem Instagram). Deixar `whatsapp: ""` desliga todos os botões de WhatsApp.
 
 O HTML também traz os mesmos textos como reserva (para quem abre sem JavaScript). Se mudar algo importante no `CONFIG`, vale atualizar o texto equivalente no `index.html`.
 
@@ -67,7 +65,7 @@ e abrir `http://localhost:8091`.
 6. Exemplo: modelo de site de salão, **identificado como exemplo ilustrativo**
 7. Preço: R$ 497 (único), oferta de R$ 397 para os 3 primeiros em troca de depoimento, plano opcional R$ 197/ano
 8. Perguntas frequentes
-9. Contato: WhatsApp (e-mail e Instagram quando preenchidos)
+9. Contato: só WhatsApp
 
 Extras: botão flutuante de WhatsApp (some perto do contato e do rodapé), FAQ que abre uma pergunta por vez, link "Pular para o conteúdo", textos alternativos nas imagens.
 
@@ -119,6 +117,5 @@ O Registro.br tem 4 contatos por domínio: titular, administrativo, técnico e c
 
 ## Pendências
 
-- [ ] Preencher `email` e `instagram` no `CONFIG`
 - [ ] Registrar o domínio da Myl Sites e ajustar `canonical` e `og:image`
 - [ ] Publicar (recomendado: Cloudflare Pages conectado a este repositório)

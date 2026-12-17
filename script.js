@@ -24,9 +24,6 @@ const CONFIG = {
   // Contatos
   whatsapp: "5511927341564", // DDI + DDD + número, só dígitos. Deixe "" para desligar o WhatsApp.
   whatsappMensagem: "Olá! Quero saber sobre o site para o meu negócio.",
-  email: "[E-MAIL]",         // ex.: "contato@mylsites.com.br"
-  emailAssunto: "Quero um site para o meu negócio",
-  instagram: "[@USUARIO]",   // ex.: "@mylsites"
 };
 
 /* =========================================================
@@ -65,25 +62,6 @@ const CONFIG = {
     } else {
       el.href = "#contato"; // botões "Quero meu site" levam para a seção de contato
       el.removeAttribute("target");
-    }
-  });
-
-  // E-mail
-  $$("[data-email]").forEach((el) => {
-    if (preenchido(CONFIG.email)) {
-      el.href = "mailto:" + CONFIG.email.trim() + "?subject=" + encodeURIComponent(CONFIG.emailAssunto || "");
-    } else {
-      el.remove();
-    }
-  });
-
-  // Instagram
-  $$("[data-instagram]").forEach((el) => {
-    if (preenchido(CONFIG.instagram)) {
-      const usuario = CONFIG.instagram.trim().replace(/^@/, "");
-      el.href = "https://www.instagram.com/" + encodeURIComponent(usuario) + "/";
-    } else {
-      el.remove();
     }
   });
 
